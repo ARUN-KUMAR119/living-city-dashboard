@@ -19,14 +19,18 @@ Build a dashboard to monitor and manage a simulated city. The server in this rep
 
 ### Rules
 
-- Use HTML/CSS/JS or React, whichever you prefer. Chart libraries (Chart.js, Recharts, etc.) are allowed.
+- React or Next.js is preferred, but you may use plain HTML, CSS, and JavaScript or any other framework. Chart libraries (Chart.js, Recharts, etc.) are allowed.
 - Tip: keep the API URL in one variable, e.g. `const API = "http://localhost:4000"`.
 - To test connection loss, stop the server (Ctrl+C) while your app is running, then start it again.
 - To test how your app handles errors, run `npm run start:chaos` instead of `npm start`. About 10% of requests will then fail with a `500` error.
 
 ### Submission
 
-- Submit your GitHub repo link. Replace this README (or add a section) with how to run your project, your features and screenshots.
+Submit one link to your own public GitHub repository containing the following.
+
+- **Source code:** Your complete project, with your frontend inside the `client` folder.
+- **README.md:** Setup instructions, your features, and screenshots. You can replace this README.
+- **AI_USE.md:** If you used AI tools, describe where and how you used them.
 
 ## API Reference
 

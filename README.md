@@ -1,4 +1,4 @@
-# The Living City — Frontend Recruitment Task
+# The Living City - Frontend Recruitment Task
 
 Build a dashboard to monitor and manage a simulated city. The server in this repo runs the simulation. Your job is to display it and let the user manage it.
 

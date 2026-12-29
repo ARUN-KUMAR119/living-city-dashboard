@@ -5,11 +5,13 @@ A real-time city monitoring and control dashboard built with **React + Vite**, *
 ## Screenshots
 
 ### Operations Center Overview
-![Living City Dashboard](./screenshots/dashboard.png)
+![Living City Dashboard](./screenshot/dashboard.png)
 
 ### Interactive Map Inspector & Active Alerts
-![Active Alerts and Map Inspector](./screenshots/alert-and-map.png)
+![Active Alerts and Map Inspector](./screenshot/alert-and-map.png)
 
+### Each District's data
+![Each District's data](./screenshot/district-and-data.png)
 ---
 
 ## Features Implemented
